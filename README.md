@@ -79,7 +79,4 @@ We utilized the **RAVDESS** dataset, which includes 8 distinct emotions:
 ## 👥 Authors
 
 * [Eshtiaque Ahmed] - Lead Researcher - [Eshtiaque-Ahmed](https://github.com/Eshtiaque)]
-* [Tasnia Washim] - Colead-Researcher - [Tasnia-washim](https://github.com/tasniawashim)]
-* [Md Istihad Tamim] - Co-Researcher - [Istihad-Tamim](https://github.com/IstihadTamim318)]
-
 **---**
